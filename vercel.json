@@ -2,11 +2,11 @@
   "version": 2,
   "builds": [
     {
-      "src": "vijay_portfolio.html",
+      "src": "index.html",
       "use": "@vercel/static"
     }
   ],
   "routes": [
-    { "src": "/", "dest": "/vijay_portfolio.html" }
+    { "src": "/", "dest": "/index.html" }
   ]
 }
